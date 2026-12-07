@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [6.0.2] - 2026-12-07
+
+### Changed
+
+- Bump jose-clj (optional dependency) to 0.9.3.
+
 ## [6.0.1] - 2026-11-25
 
 ### Changed
